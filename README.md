@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hello there, I'm TommyWard294 🎸
 
-<!--
-**TommyWard294/TommyWard294** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Network engineer · TypeScript, React & Node.js
 
-Here are some ideas to get you started:
+**Tech I use:** OCaml, PHP, Python & pandas, C, Java & Kotlin
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Interests
+
+- CSS
+- automation
+
+### Beyond code
+
+- Loves language learning and coffee brewing
+- Usually outside when the weather cooperates
+
+### Who am I
+
+- ⚡ Enjoys vinyl records and swimming
+- 🔭 Currently building a tool that scratches my own itch
